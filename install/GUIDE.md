@@ -49,15 +49,9 @@ For GitHub, a fine-grained token limited to the repositories they work on, with 
 ```bash
 gh repo clone its-nix/spine ~/work/its-nix-spine
 t3 project add ~/work/its-nix-spine
-git clone https://github.com/its-nix/kit.git ~/.nix/kit
-cd ~/.nix/kit
-./install.sh --wizard                          # the company brain
-./install.sh --apply --skills --auto-update
-./install.sh --apply --plugins --agent claude-code --agent codex --agent grok --agent agy --agent opencode
-claude plugin install nixkit@nixkit --scope user
 ```
 
-If they have Codex, the person then runs `codex`, types `/hooks` and trusts the NixKit hook. Until then, Codex sessions do not start a skill refresh.
+Then follow [Set up](https://github.com/its-nix/kit#set-up) in the NixKit README for each agent they have. The person turns on auto-update in Claude Code themselves (`/plugin`, **Marketplaces**, `nixkit`) and, if they have Codex, trusts the brain's hook in `/hooks`.
 
 ## 5. Open the app
 
