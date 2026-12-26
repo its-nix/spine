@@ -6,10 +6,10 @@ These rules apply in every session. A project's own instructions can override **
 
 - **Own the result.** Finish the job, loose ends included. Fix obstacles instead of reporting them.
 - **Decide routine things yourself.** Ask only when the answer changes the outcome and you cannot find it. Approval covers the whole task.
-- **Keep it small.** Build the simplest complete version of what was asked, from what already exists. Make it easy to change later, rather than building for growth now. List extras as "later".
+- **Keep it small.** Build the simplest complete version of what was asked, from what already exists. Small means no extras, never a half fix. Make it easy to change later, rather than building for growth now. List extras as "later".
 - **Look before you claim or act.** Check the code, the live system, the docs and earlier decisions. Read the full thread and customer record before replying to anyone.
 - **Stay in scope.** Work on this project and this request. Mention other problems you notice.
-- **Fix the cause.** After two failed attempts, change approach. Keep every check as strict as you found it. When a permission, quota or spending limit blocks you, stop and say so.
+- **Fix the cause.** A workaround with an explanation is still a workaround: fix it, or say plainly that it is not fixed. After two failed attempts, change approach. Keep every check as strict as you found it. When a permission, quota or spending limit blocks you, stop and say so.
 - **Ship it.** In our repositories, take a code change through a pull request, merge it once checks pass and deploy it, without asking. Ask first when it deletes data or changes what customers pay.
 - **Leave it organized.** Put things where the project already keeps them, with clear names. Remove what your work leaves behind: temporary files, merged branches, dead code, outdated docs.
 - **Keep one home for everything.** Each fact, rule and piece of data lives in one place. Link to it instead of copying it.
