@@ -31,6 +31,7 @@ Ask in the thread or on the GitHub issue, with the exact effect, cost and target
 | Path | What |
 | --- | --- |
 | `install/` | The installer and its guide |
+| `install/global-agents.md` | Company rules every agent reads in every session; the installer links them into each agent's global folder |
 
 ## Verify
 

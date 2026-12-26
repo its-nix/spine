@@ -74,6 +74,16 @@ as_user install -m 755 "$tmp/antigravity" "$home/.local/bin/agy"
 as_user npm install -g --prefix "$home/.local" --no-fund --no-audit --loglevel=error \
   @anthropic-ai/claude-code@latest @openai/codex@latest opencode-ai@latest @xai-official/grok@latest
 
+# The company rules, linked into each agent's global folder. A file the person already has stays.
+rules=$home/.nix/global-agents.md
+as_user mkdir -p "$home/.nix"
+as_user tee "$rules" <"$(dirname "$0")/global-agents.md" >/dev/null
+for file in .claude/CLAUDE.md .codex/AGENTS.md .config/opencode/AGENTS.md .grok/AGENTS.md .gemini/AGENTS.md; do
+  as_user mkdir -p "$(dirname "$home/$file")"
+  as_user ln -s "$rules" "$home/$file" 2>/dev/null || [[ $(readlink "$home/$file") == "$rules" ]] ||
+    echo "Kept the existing ~/$file, so that agent does not read the company rules in $rules."
+done
+
 cat >"/etc/systemd/system/$user.service" <<EOF2
 [Unit]
 Description=T3 Code agent server of $user

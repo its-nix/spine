@@ -36,6 +36,11 @@ jobs:
             echo "== $tool"
             sudo -iu ci-nixos env PATH=/home/ci-nixos/.local/bin:/usr/bin:/bin "$tool" --version
           done
+      - name: Every agent gets the company rules
+        run: |
+          for file in .claude/CLAUDE.md .codex/AGENTS.md .config/opencode/AGENTS.md .grok/AGENTS.md .gemini/AGENTS.md; do
+            sudo -u ci-nixos cat "/home/ci-nixos/$file" | cmp - install/global-agents.md
+          done
       - name: Service log
         if: failure()
         run: sudo journalctl -u ci-nixos.service --no-pager -n 100
