@@ -11,6 +11,7 @@ In a clone of this repository, ask your coding agent to "install my server". It 
 | Path | What |
 | --- | --- |
 | `install/` | The installer and its guide |
+| `install/global-agents.md` | Company rules every agent reads in every session |
 | `AGENTS.md` | What agents may do, and what needs the founder |
 
 Shared skills come from [NixKit](https://github.com/its-nix/kit) and shared knowledge from the company brain. Neither is stored here. Logins, threads and repositories live on each person's server, never in Git.
